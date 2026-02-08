@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_xero_config_user,xero.config.user,xero_integration.model_xero_config,base.group_user,1,0,0,0
+access_xero_config_manager,xero.config.manager,xero_integration.model_xero_config,base.group_system,1,1,1,1
+access_xero_sync_user,xero.sync.user,xero_integration.model_xero_sync,base.group_user,1,0,0,0
